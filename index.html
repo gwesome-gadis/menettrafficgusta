@@ -1,0 +1,39 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Loading...</title>
+
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-531Y88LFNQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-531Y88LFNQ');
+</script>
+</head>
+
+<body>
+  <script>
+    const destinations = [
+      "https://situateddivine.com/d40w8mx5c?key=e15240371508f21838848c29a618630a"
+    ];
+
+    const destination = destinations[Math.floor(Math.random() * destinations.length)];
+
+    // Gi event GA4 (onsite) - không ch phản hồi
+    gtag('event', 'redirect_click', {
+      destination: destination,
+      timestamp: new Date().toISOString()
+    });
+
+    // Redirect ngay lập tức
+    setTimeout(() => {
+      window.location.href = destination;
+    }, 0);
+  </script>
+</body>
+</html>
